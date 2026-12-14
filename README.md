@@ -1,48 +1,32 @@
-# 📝 PDF to Word Converter — Easy CV BD | PDF থেকে Word কনভার্টার অনলাইন
+# পিডিএফ টু ওয়ার্ড কনভার্টার — PDF to Word Converter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+অফিসের ডকুমেন্ট, অ্যাসাইনমেন্ট বা পুরোনো CV-র PDF এডিট করতে হলে Easy CV BD-এর **PDF to Word converter** দিয়ে টেক্সট, টেবিল ও লেআউট যতটা সম্ভব ঠিক রেখে editable Word ফাইলে রূপান্তর করা যায় — লগইন ছাড়াই, মোবাইল বা কম্পিউটার থেকে।
 
-**Convert PDF to editable Word/DOC online** with the Easy CV BD tool — for Bangladesh students, job applicants and office documents.
+👉 **[PDF থেকে Word তৈরি করুন](https://easycvbd.com/tools/pdf-to-word.php)**
 
-**Easy CV BD টুল দিয়ে অনলাইনে PDF এডিটেবল Word/DOC-এ রূপান্তর করুন** — বাংলাদেশের শিক্ষার্থী, চাকরি প্রার্থী ও অফিস ডকুমেন্টের জন্য।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **Editable Word output** — রূপান্তরিত ফাইল Microsoft Word ও Google Docs-এ খুলে সরাসরি এডিট করা যায়
+- **টেবিল ও লেআউট সংরক্ষণ** — টেবিল, বর্ডার ও অরিজিনাল ফরমেটিং যতটা সম্ভব অক্ষুণ্ণ রাখা হয়
+- **Preview** — download-এর আগে রূপান্তরিত লেখা যাচাই করা যায়
+- **লগইন লাগে না** — PDF সিলেক্ট বা ড্রপ করলেই রূপান্তর শুরু হয়
 
-## 🔗 Links / লিংক
+মনে রাখবেন: আউটপুট ফাইলটি **.doc (Word-compatible)** ফরম্যাটে নামে, এটি প্রকৃত .docx ফাইল নয় — তবে Word ও Google Docs দুটোতেই খোলে ও এডিট হয়।
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/pdf-to-word.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+## কীভাবে ব্যবহার করবেন
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+1. বক্সে PDF ফাইলটি ড্রপ করুন বা সিলেক্ট করুন।
+2. রূপান্তর শেষ হলে preview দেখুন।
+3. **Download Word** করে Word বা Google Docs-এ এডিট করুন।
 
-| English | বাংলা |
-|---|---|
-| PDF to editable Word/DOC | PDF থেকে এডিটেবল Word/DOC |
-| Study, job & office documents | পড়াশোনা, চাকরি ও অফিস ডকুমেন্ট |
-| Download-ready Word file | ডাউনলোড-রেডি Word ফাইল |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+## সাধারণ প্রশ্ন
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+**স্ক্যান করা PDF থেকে Word হবে?**
+টেক্সট-ভিত্তিক PDF-এ সবচেয়ে ভালো ফল পাওয়া যায়; স্ক্যান করা ছবির PDF-এ লেখা নাও আসতে পারে।
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📤 Upload your PDF. / PDF আপলোড করুন।
-3. 📝 Convert and download Word file. / রূপান্তর করে Word ফাইল ডাউনলোড করুন।
+**Word থেকে আবার PDF লাগলে?**
+[Word to PDF Converter](https://easycvbd.com/tools/word-to-pdf.php) ব্যবহার করুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-`pdf to word converter` · `pdf to doc bangladesh` · `PDF থেকে Word` · `পিডিএফ টু ওয়ার্ড` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Editable? | এডিট করা যাবে কি? | ✅ Word output is editable; check formatting. / Word আউটপুট এডিটেবল; ফরম্যাট যাচাই করুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — PDF to Word, CV ও document tools: [easycvbd.com](https://easycvbd.com/)*
